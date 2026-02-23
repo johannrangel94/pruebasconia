@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "prueba-con-ia-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pruebaConIa/PruebaConIaWebPart.js",
+          "manifest": "./src/webparts/pruebaConIa/PruebaConIaWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PruebaConIaWebPartStrings": "lib/webparts/pruebaConIa/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

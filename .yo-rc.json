@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.4",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "prueba-con-ia",
+    "libraryId": "7e8fee83-3054-4305-81e7-4365773f2b3d",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "prueba-con-ia",
+    "solutionShortDescription": "prueba-con-ia description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

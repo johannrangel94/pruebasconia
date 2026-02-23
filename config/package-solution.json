@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "prueba-con-ia-client-side-solution",
+    "id": "7e8fee83-3054-4305-81e7-4365773f2b3d",
+    "version": "1.0.0.0",
+    "webApiPermissionRequests": [
+      {
+        "resource": "sp-permissions-admin-api",
+        "scope": "access_as_user"
+      }
+    ],
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "prueba-con-ia description"
+      },
+      "longDescription": {
+        "default": "prueba-con-ia description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "prueba-con-ia Feature",
+        "description": "The feature that activates elements of the prueba-con-ia solution.",
+        "id": "273ddc65-9f21-4d8b-914a-36b6e165e1c7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/prueba-con-ia.sppkg"
+  }
+}
